@@ -174,25 +174,25 @@ sophie = {
 ![Language](https://img.shields.io/github/languages/top/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
 ![Last commit](https://img.shields.io/github/last-commit/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
 
-An open-source REST API for managing Architecture Decision Records, built with FastAPI. Important decisions need more sections, evidence and a second person, and **every change stays in the history**.
+An open-source service for Architecture Decision Records that answers the question of an incident: **which decision was in force that day**. Important decisions need evidence and a second person, and every change stays in a history that only grows.
 
 ### [GRARED](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2)
 
 ![Language](https://img.shields.io/github/languages/top/sophie-pyxis/IAG_USP-GRARED-v2?style=flat-square&color=2f6b4c&labelColor=14181b)
 
-Open-source gravimetric reduction in Python, from a research project at the Potential Methods Laboratory of IAG-USP (2017 – 2018).
+Open-source gravimetric reduction in Python, from a research project at the Potential Methods Laboratory of IAG-USP (2017 – 2018). It refuses wrong input with its line and states the uncertainty of each result.
 
 ### More work
 
 | Project | What it shows |
 |---|---|
-| [Azure reference architectures](https://github.com/sophie-pyxis/azure-architecture-reference) | Four architectures on Azure, each with the decision that matters, the option refused and the AWS equivalent. |
-| [Beverage sales lakehouse](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse) | A small lakehouse that accounts for every row: valid, quarantined or duplicated. |
-| [Serverless scoring API](https://github.com/sophie-pyxis/case-ml-scoring-api) | A credit-risk model served from AWS Lambda, with no model server and no pickle. |
-| [Which discount pays?](https://github.com/sophie-pyxis/case-promotion-experiment) | Choosing a discount from a randomised experiment, on money and not on conversion. |
-| [Deforestation by municipality](https://github.com/sophie-pyxis/case-deforestation-monitoring) | Deforested area by municipality, without counting a hectare twice. |
-| [Star rating from review text](https://github.com/sophie-pyxis/case-review-rating-nlp) | Predicting a 1 to 5 rating from a Portuguese review, with an honest test. |
-| [Win prediction from LoL line-ups](https://github.com/sophie-pyxis/lol-win-prediction) | How much of a match is decided before it starts. With Mário Vasconcelos, for the Dados de Fato community. |
+| [Azure reference architectures](https://github.com/sophie-pyxis/azure-architecture-reference) | Four architectures as local labs that break on purpose, with Azure, AWS and Google Cloud side by side. |
+| [Beverage sales lakehouse](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse) | A lakehouse that audits every row before anybody can read it. Readers move with a single commit. |
+| [Credit scoring API](https://github.com/sophie-pyxis/case-ml-scoring-api) | A credit score that is safe to ask twice, and a store that does not give the income away. |
+| [Which discount pays?](https://github.com/sophie-pyxis/case-promotion-experiment) | A test on margin, not on sales, with planned looks and a rule written before the first result. |
+| [Deforestation by municipality](https://github.com/sophie-pyxis/case-deforestation-monitoring) | Deforested area without counting a hectare twice, and the size of each measurement mistake. |
+| [Star rating from review text](https://github.com/sophie-pyxis/case-review-rating-nlp) | Stars from a Portuguese review, with a test that a copy of the data cannot pass. |
+| [Win prediction from LoL line-ups](https://github.com/sophie-pyxis/lol-win-prediction) | How much of a match is decided before it starts, and where the model is wrong. With Mário Vasconcelos, for the Dados de Fato community. |
 | [Python básico](https://github.com/sophie-pyxis/python-basico) | Four lessons in Portuguese for people who have never programmed, used in the DiversificaDev programme. |
 
 ---
