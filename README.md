@@ -195,13 +195,13 @@ Open-source gravimetric reduction in Python, from a research project at the Pote
 | [Deforestation by municipality](https://github.com/sophie-pyxis/case-deforestation-monitoring) | Deforested area without counting a hectare twice, and the size of each measurement mistake. |
 | [Star rating from review text](https://github.com/sophie-pyxis/case-review-rating-nlp) | Stars from a Portuguese review, with a test that a copy of the data cannot pass. |
 | [Win prediction from LoL line-ups](https://github.com/sophie-pyxis/lol-win-prediction) | How much of a match is decided before it starts, and where the model is wrong. With Mário Vasconcelos, for the Dados de Fato community. |
-| [Python básico](https://github.com/sophie-pyxis/python-basico) | Four lessons in Portuguese for people who have never programmed, used in the DiversificaDev programme. |
+| [Diversifica Dev: from first print to architecture](https://github.com/sophie-pyxis/diversifica-dev-arquitetura) | A free course in English and Portuguese for people who have never programmed, from the first print to defending an enterprise architecture. In production, with 1,246 lessons mapped. |
 
 ---
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-community.svg" width="34" align="absmiddle" alt=""> Community
 
-**Executive Director, DiversificaDev** (Jan 2024 – Apr 2025). Led a tech education community that trained **2,000+ people** in Python, data and AI, with a focus on underrepresented groups entering technology. The Python lessons are open: [python-basico](https://github.com/sophie-pyxis/python-basico).
+**Executive Director, DiversificaDev** (Jan 2024 – Apr 2025). Led a tech education community that trained **2,000+ people** in Python, data and AI, with a focus on underrepresented groups entering technology. The Python lessons I taught there are now an open course, from first print to architecture: [diversifica-dev-arquitetura](https://github.com/sophie-pyxis/diversifica-dev-arquitetura).
 
 ---
 

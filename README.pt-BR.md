@@ -195,13 +195,13 @@ Redução gravimétrica open source em Python, de um projeto de pesquisa do Labo
 | [Desmatamento por município](https://github.com/sophie-pyxis/case-deforestation-monitoring) | Área desmatada sem contar o mesmo hectare duas vezes, e o tamanho de cada erro de medição. |
 | [Nota a partir do texto da avaliação](https://github.com/sophie-pyxis/case-review-rating-nlp) | Estrelas a partir de uma avaliação em português, com um teste em que uma cópia dos dados não passa. |
 | [Previsão de vitória pelas escalações do LoL](https://github.com/sophie-pyxis/lol-win-prediction) | Quanto de uma partida se decide antes de começar, e onde o modelo erra. Com Mário Vasconcelos, para a comunidade Dados de Fato. |
-| [Python básico](https://github.com/sophie-pyxis/python-basico) | Quatro aulas em português para quem nunca programou, usadas no programa da DiversificaDev. |
+| [Diversifica Dev: do primeiro print à arquitetura](https://github.com/sophie-pyxis/diversifica-dev-arquitetura) | Um curso gratuito em inglês e português para quem nunca programou, do primeiro print à defesa de uma arquitetura corporativa. Em produção, com 1.246 aulas mapeadas. |
 
 ---
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-community.svg" width="34" align="absmiddle" alt=""> Comunidade
 
-**Diretora Executiva, DiversificaDev** (jan 2024 – abr 2025). Liderei uma comunidade de educação em tecnologia que formou **2.000+ pessoas** em Python, dados e IA, com foco em grupos sub-representados que estão entrando na área. As aulas de Python são abertas: [python-basico](https://github.com/sophie-pyxis/python-basico).
+**Diretora Executiva, DiversificaDev** (jan 2024 – abr 2025). Liderei uma comunidade de educação em tecnologia que formou **2.000+ pessoas** em Python, dados e IA, com foco em grupos sub-representados que estão entrando na área. As aulas de Python que dei lá viraram um curso aberto, do primeiro print à arquitetura: [diversifica-dev-arquitetura](https://github.com/sophie-pyxis/diversifica-dev-arquitetura).
 
 ---
 
