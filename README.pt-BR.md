@@ -171,6 +171,8 @@ sophie = {
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-projects.svg" width="34" align="absmiddle" alt=""> Projetos em destaque
 
+Em 2026, refiz meus repositórios antigos com os padrões que aprendi na prática e que hoje ensino. Cada um virou um case, com decisões, testes e guia de mentoria.
+
 ### [ADR Hub](https://github.com/sophie-pyxis/adr_hub)
 
 ![Linguagem](https://img.shields.io/github/languages/top/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
