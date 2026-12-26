@@ -11,6 +11,7 @@
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-14181b?style=for-the-badge&logo=linkedin-white&logoColor=8fd3ff)](https://www.linkedin.com/in/sophie-pyxis/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-14181b?style=for-the-badge&logo=githubpages&logoColor=A78BFA)](https://sophie-pyxis.github.io)
 [![Dev.to](https://img.shields.io/badge/Dev.to-14181b?style=for-the-badge&logo=devdotto&logoColor=F472B6)](https://dev.to/sophie-pyxis)
+[![CV](https://img.shields.io/badge/CV-14181b?style=for-the-badge&logo=readdotcv&logoColor=f6c177)](https://sophie-pyxis.github.io/cv/sophie-pyxis-cv-en-uk.pdf)
 ![Profile views](https://komarev.com/ghpvc/?username=sophie-pyxis&color=2f6b4c&style=for-the-badge&label=PROFILE+VIEWS)
 
 </div>
@@ -23,7 +24,7 @@ I am a **Principal Data Architect at CI&T**, leading the data architecture pract
 
 I set data strategy, vision and roadmap with executives, lead teams of engineers and architects, and deliver scalable, reliable platforms end to end, from business case to production. Over **12+ years** I have worked across **healthcare diagnostics**, **global Martech**, **UK fintech** and **legal technology**, most of it under regulation.
 
-Before CI&T, I was the **first Enterprise Architect** in IT, Digital and Innovation at **Grupo Fleury**, one of Brazil's largest healthcare diagnostics groups, where I built and chaired the Architecture Review Board and led ~30 people in five teams with a ~USD 1.8 m annual budget. At **AB InBev**, I led 12 people in two teams. I have made 30 hires.
+Before CI&T, I was the **first Enterprise Architect** in IT, Digital and Innovation at **Grupo Fleury**, one of Brazil's largest healthcare diagnostics groups, where I built and chaired the Architecture Review Board and led ~30 people in five teams, managing and approving a ~USD 5.1 m annual budget. At **AB InBev**, I led 12 people in two teams and cut the cost of the global data platform by 45% in one year, from ~USD 4.0 m to ~USD 2.2 m. I have made 30 hires.
 
 ---
 
@@ -31,7 +32,7 @@ Before CI&T, I was the **first Enterprise Architect** in IT, Digital and Innovat
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/result-1.svg" width="270" alt="45% lower global infrastructure cost through FinOps, AB InBev">
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/result-1.svg" width="270" alt="45% lower global data platform cost in one year, AB InBev">
 <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/result-2.svg" width="270" alt="23 markets under one data practice, USD 7.2 bn of annual investment, AB InBev">
 <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/result-3.svg" width="270" alt="1,000+ sources in one data platform, 40% less processing time, AB InBev">
 <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/result-4.svg" width="270" alt="About 630 engineers guided by standards, 419+ systems governed, Grupo Fleury">
@@ -102,10 +103,10 @@ sophie = {
         "engineers_guided":     "~630",
         "systems_governed":     "419+",
         "people_led":           "~30 in 5 teams",
-        "annual_budget":        "~USD 1.8 m",
+        "annual_budget":        "~USD 5.1 m",
         "sources_integrated":   "1,000+",
         "mlops_platform":       "1.2 PB",
-        "infrastructure_cost":  "-45%",
+        "data_platform_cost":   "-45%",
     },
     "languages":   ["Portuguese 🇧🇷 (native)", "English 🇬🇧 (C2, EF SET)"],
     "fun_fact":    "Silver medals at the OBFEP (physics) and OBA (astronomy) Brazilian olympiads 🏅",
@@ -173,7 +174,7 @@ sophie = {
 ![Language](https://img.shields.io/github/languages/top/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
 ![Last commit](https://img.shields.io/github/last-commit/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
 
-An open-source REST API for managing Architecture Decision Records, built with FastAPI, SQLModel and Clean Architecture. It gives teams structured, auditable decision tracking with compliance and governance fields: **7 artefact types, 29 REST endpoints and 164 automated tests**.
+An open-source REST API for managing Architecture Decision Records, built with FastAPI. Important decisions need more sections, evidence and a second person, and **every change stays in the history**.
 
 ### [GRARED](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2)
 
@@ -185,18 +186,20 @@ Open-source gravimetric reduction in Python, from a research project at the Pote
 
 | Project | What it shows |
 |---|---|
-| [Serverless ML inference API](https://github.com/sophie-pyxis/mlops_engineer_test_01) | AWS Lambda, API Gateway, DynamoDB and Terraform, with an OpenAPI 3.0 contract and Clean Architecture |
-| [PySpark ETL](https://github.com/sophie-pyxis/data-engineering-test-01-spark) | An end-to-end ETL on beverage sales data |
-| [Martech analytics](https://github.com/sophie-pyxis/data-analyst-test-01-martech) | Advertiser behaviour and promotion impact with SQL and Seaborn |
-| [Geospatial analysis](https://github.com/sophie-pyxis/data-scientist-test-01-geo) | Municipal data for Minas Gerais with GeoPandas |
-| [NLP on customer reviews](https://github.com/sophie-pyxis/data-scientist-test-02-nlp) | Rating prediction over 130,000+ e-commerce reviews |
-| [Match prediction](https://github.com/sophie-pyxis/dados_de_fato-predict_lol) | A Dados de Fato community project on League of Legends |
+| [Azure reference architectures](https://github.com/sophie-pyxis/azure-architecture-reference) | Four architectures on Azure, each with the decision that matters, the option refused and the AWS equivalent. |
+| [Beverage sales lakehouse](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse) | A small lakehouse that accounts for every row: valid, quarantined or duplicated. |
+| [Serverless scoring API](https://github.com/sophie-pyxis/case-ml-scoring-api) | A credit-risk model served from AWS Lambda, with no model server and no pickle. |
+| [Which discount pays?](https://github.com/sophie-pyxis/case-promotion-experiment) | Choosing a discount from a randomised experiment, on money and not on conversion. |
+| [Deforestation by municipality](https://github.com/sophie-pyxis/case-deforestation-monitoring) | Deforested area by municipality, without counting a hectare twice. |
+| [Star rating from review text](https://github.com/sophie-pyxis/case-review-rating-nlp) | Predicting a 1 to 5 rating from a Portuguese review, with an honest test. |
+| [Win prediction from LoL line-ups](https://github.com/sophie-pyxis/lol-win-prediction) | How much of a match is decided before it starts. With Mário Vasconcelos, for the Dados de Fato community. |
+| [Python básico](https://github.com/sophie-pyxis/python-basico) | Four lessons in Portuguese for people who have never programmed, used in the DiversificaDev programme. |
 
 ---
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-community.svg" width="34" align="absmiddle" alt=""> Community
 
-**Executive Director, DiversificaDev** (Jan 2024 – Apr 2025). Led a tech education community that trained **2,000+ people** in Python, data and AI, with a focus on underrepresented groups entering technology. The lesson notebooks are open: [aulas_transdevs](https://github.com/sophie-pyxis/aulas_transdevs).
+**Executive Director, DiversificaDev** (Jan 2024 – Apr 2025). Led a tech education community that trained **2,000+ people** in Python, data and AI, with a focus on underrepresented groups entering technology. The Python lessons are open: [python-basico](https://github.com/sophie-pyxis/python-basico).
 
 ---
 
