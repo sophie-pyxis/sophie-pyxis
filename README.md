@@ -1,3 +1,5 @@
+**English** | [Português](https://github.com/sophie-pyxis/sophie-pyxis/blob/main/README.pt-BR.md)
+
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/hero.svg" width="100%" alt="A path from the stars and geophysics, through computer vision, tax, global marketing and healthcare, to the data lake house">
