@@ -185,7 +185,7 @@ New in December 2026: an open-source local memory for AI assistants. Every fact 
 ![Language](https://img.shields.io/github/languages/top/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
 ![Last commit](https://img.shields.io/github/last-commit/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
 
-An open-source service for Architecture Decision Records that answers the question of an incident: **which decision was in force that day**. Important decisions need evidence and a second person, and every change stays in a history that only grows.
+An open-source hub for Architecture Decision Records that LLMs use first, through MCP. Each decision lives in its repository and has a twin in the hub, so an assistant can tell **which decision is in force, where it counts and what replaced it**, and leaves the choice to a person. It installs on Windows, macOS and Linux, and writes the files for a cheap cloud plan or a company cluster. Version 4 is in development; version 3, in the same repository, answers which decision was in force on the day of an incident. [Guide](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/architecture-hub.md) · [Interactive page](https://sophie-pyxis.github.io/adr_hub/)
 
 ### [GRARED](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2)
 

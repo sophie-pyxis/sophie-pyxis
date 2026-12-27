@@ -185,7 +185,7 @@ Novo em dezembro de 2026: uma memória local e open source para assistentes de I
 ![Linguagem](https://img.shields.io/github/languages/top/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
 ![Último commit](https://img.shields.io/github/last-commit/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
 
-Um serviço open source para registros de decisões de arquitetura (ADRs) que responde à pergunta de um incidente: **qual decisão estava em vigor naquele dia**. Decisões importantes precisam de evidência e de uma segunda pessoa, e cada mudança fica em um histórico que só cresce.
+Um hub open source para registros de decisões de arquitetura (ADRs), usado primeiro por LLMs, via MCP. Cada decisão mora no repositório dela e tem uma gêmea no hub. Assim, um assistente sabe **qual decisão está em vigor, onde ela vale e o que a substituiu**, e deixa a escolha para uma pessoa. Instala em Windows, macOS e Linux, e escreve os arquivos para um plano barato de nuvem ou para o cluster de uma empresa. A versão 4 está em desenvolvimento; a versão 3, no mesmo repositório, responde qual decisão estava em vigor no dia de um incidente. [Guia](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/pt-BR/architecture-hub.md) · [Página interativa](https://sophie-pyxis.github.io/adr_hub/pt/)
 
 ### [GRARED](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2)
 
