@@ -204,13 +204,13 @@ Redução gravimétrica open source em Python, de um projeto de pesquisa do Labo
 | [Desmatamento por município](https://github.com/sophie-pyxis/case-deforestation-monitoring) | Área desmatada sem contar o mesmo hectare duas vezes, e o tamanho de cada erro de medição. |
 | [Nota a partir do texto da avaliação](https://github.com/sophie-pyxis/case-review-rating-nlp) | Estrelas a partir de uma avaliação em português, com um teste em que uma cópia dos dados não passa. |
 | [Previsão de vitória pelas escalações do LoL](https://github.com/sophie-pyxis/lol-win-prediction) | Quanto de uma partida se decide antes de começar, e onde o modelo erra. Com Mário Vasconcelos, para a comunidade Dados de Fato. |
-| [Diversifica Dev: do primeiro print à arquitetura](https://sophie-pyxis.github.io/diversifica-dev-arquitetura/pt/) | Um curso gratuito em inglês e português para quem nunca programou, do primeiro print à defesa de uma arquitetura corporativa. São 1.246 aulas em 19 níveis. [Ver o código](https://github.com/sophie-pyxis/diversifica-dev-arquitetura) |
+| [Sopa Architecture Formation: do primeiro print à arquitetura](https://sophie-pyxis.github.io/sopa-architecture-formation/pt/) | Um curso gratuito em inglês e português para quem nunca programou, do primeiro print à defesa de uma arquitetura corporativa. São 1.246 aulas em 19 níveis. [Ver o código](https://github.com/sophie-pyxis/sopa-architecture-formation) |
 
 ---
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-community.svg" width="34" align="absmiddle" alt=""> Comunidade
 
-**Diretora Executiva, DiversificaDev** (jan 2024 – abr 2025). Liderei uma comunidade de educação em tecnologia que formou **2.000+ pessoas** em Python, dados e IA, com foco em grupos sub-representados que estão entrando na área. As aulas de Python que dei lá viraram um curso aberto, do primeiro print à arquitetura: [abrir o curso](https://sophie-pyxis.github.io/diversifica-dev-arquitetura/pt/).
+**Diretora Executiva, DiversificaDev** (jan 2024 – abr 2025). Liderei uma comunidade de educação em tecnologia que formou **2.000+ pessoas** em Python, dados e IA, com foco em grupos sub-representados que estão entrando na área.
 
 ---
 
