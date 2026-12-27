@@ -173,6 +173,13 @@ sophie = {
 
 In 2026 I rebuilt my older repositories with the standards I learned in practice and now teach. Each one became a case, with decisions, tests and a mentoring guide.
 
+### [SOPA Ontology Graph](https://github.com/sophie-pyxis/sopa-ontology-graph)
+
+![Language](https://img.shields.io/github/languages/top/sophie-pyxis/sopa-ontology-graph?style=flat-square&color=2f6b4c&labelColor=14181b)
+![Last commit](https://img.shields.io/github/last-commit/sophie-pyxis/sopa-ontology-graph?style=flat-square&color=2f6b4c&labelColor=14181b)
+
+New in December 2026: an open-source local memory for AI assistants. Every fact keeps **where it came from, since when it holds and what it replaced**, and an inference is always marked as one. It ships 39 MCP tools, 12 skills and a fictional company to try it on. Install with `npx plugins add sophie-pyxis/sopa-ontology-graph`.
+
 ### [ADR Hub](https://github.com/sophie-pyxis/adr_hub)
 
 ![Language](https://img.shields.io/github/languages/top/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
