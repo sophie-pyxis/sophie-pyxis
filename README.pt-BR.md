@@ -178,7 +178,7 @@ Em 2026, refiz meus repositórios antigos com os padrões que aprendi na prátic
 ![Linguagem](https://img.shields.io/github/languages/top/sophie-pyxis/sopa-ontology-graph?style=flat-square&color=2f6b4c&labelColor=14181b)
 ![Último commit](https://img.shields.io/github/last-commit/sophie-pyxis/sopa-ontology-graph?style=flat-square&color=2f6b4c&labelColor=14181b)
 
-Novo em dezembro de 2026: uma memória local e open source para assistentes de IA. Cada fato guarda **de onde veio, desde quando vale e o que substituiu**, e uma inferência sempre aparece marcada como inferência. Traz 39 ferramentas MCP, 12 skills e uma empresa fictícia para experimentar. Instale com `npx plugins add sophie-pyxis/sopa-ontology-graph`.
+Novo em dezembro de 2026: uma memória local e open source para assistentes de IA. Cada fato guarda **de onde veio, desde quando vale e o que substituiu**, e uma inferência sempre aparece marcada como inferência. Traz 39 ferramentas MCP, 12 skills e uma empresa fictícia para experimentar. **[Abrir a página interativa](https://sophie-pyxis.github.io/sopa-ontology-graph/pt/).** Instale com `npx plugins add sophie-pyxis/sopa-ontology-graph`.
 
 ### [ADR Hub](https://github.com/sophie-pyxis/adr_hub)
 
