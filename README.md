@@ -6,12 +6,13 @@
 
 # Sophie Pyxis
 
-[![Principal Data Architect](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=B8F5D0&center=true&vCenter=true&width=840&lines=Principal+Data+Architect+%C2%B7+CI%26T;Data+strategy+%C2%B7+Architecture+governance+%C2%B7+Technical+leadership;Lakehouse+%7C+Data+Mesh+%7C+MLOps+%7C+Generative+AI;AWS+%7C+Azure+%7C+GCP+%7C+Databricks+%7C+Terraform;12%2B+years+%C2%B7+Healthcare+%C2%B7+Martech+%C2%B7+Fintech+%C2%B7+Legal+technology)](https://www.linkedin.com/in/sophie-pyxis/)
+**Data strategy · Architecture governance · Technical leadership**<br>
+Lakehouse · Data Mesh · MLOps · Generative AI
 
 🏳️‍⚧️ **Trans woman** &nbsp;|&nbsp; 🏛️ **Principal Data Architect · 12+ years** &nbsp;|&nbsp; ⚧️ **Former Executive Director, DiversificaDev**
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-14181b?style=for-the-badge&logo=linkedin-white&logoColor=8fd3ff)](https://www.linkedin.com/in/sophie-pyxis/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-14181b?style=for-the-badge&logo=githubpages&logoColor=A78BFA)](https://sophie-pyxis.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-14181b?style=for-the-badge&logo=html5&logoColor=A78BFA)](https://sophie-pyxis.github.io)
 [![Dev.to](https://img.shields.io/badge/Dev.to-14181b?style=for-the-badge&logo=devdotto&logoColor=F472B6)](https://dev.to/sophie-pyxis)
 [![CV](https://img.shields.io/badge/CV-14181b?style=for-the-badge&logo=readdotcv&logoColor=f6c177)](https://sophie-pyxis.github.io/cv/sophie-pyxis-cv-en-uk.pdf)
 ![Profile views](https://komarev.com/ghpvc/?username=sophie-pyxis&color=2f6b4c&style=for-the-badge&label=PROFILE+VIEWS)
@@ -173,38 +174,88 @@ sophie = {
 
 In 2026 I rebuilt my older repositories with the standards I learned in practice and now teach. Each one became a case, with decisions, tests and a mentoring guide.
 
-### [SOPA Ontology Graph](https://github.com/sophie-pyxis/sopa-ontology-graph)
-
-![Language](https://img.shields.io/github/languages/top/sophie-pyxis/sopa-ontology-graph?style=flat-square&color=2f6b4c&labelColor=14181b)
-![Last commit](https://img.shields.io/github/last-commit/sophie-pyxis/sopa-ontology-graph?style=flat-square&color=2f6b4c&labelColor=14181b)
-
-New in December 2026: an open-source local memory for AI assistants. Every fact keeps **where it came from, since when it holds and what it replaced**, and an inference is always marked as one. It ships 39 MCP tools, 12 skills and a fictional company to try it on. **[Open the interactive page](https://sophie-pyxis.github.io/sopa-ontology-graph/).** Install with `npx plugins add sophie-pyxis/sopa-ontology-graph`.
-
-### [ADR Hub](https://github.com/sophie-pyxis/adr_hub)
-
-![Language](https://img.shields.io/github/languages/top/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
-![Last commit](https://img.shields.io/github/last-commit/sophie-pyxis/adr_hub?style=flat-square&color=2f6b4c&labelColor=14181b)
-
-An open-source hub for Architecture Decision Records that LLMs use first, through MCP. Each decision lives in its repository and has a twin in the hub, so an assistant can tell **which decision is in force, where it counts and what replaced it**, and leaves the choice to a person. It installs on Windows, macOS and Linux, and writes the files for a cheap cloud plan or a company cluster. Version 4 is in development; version 3, in the same repository, answers which decision was in force on the day of an incident. [Guide](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/architecture-hub.md) · [Interactive page](https://sophie-pyxis.github.io/adr_hub/)
-
-### [GRARED](https://github.com/sophie-pyxis/IAG_USP-GRARED-v2)
-
-![Language](https://img.shields.io/github/languages/top/sophie-pyxis/IAG_USP-GRARED-v2?style=flat-square&color=2f6b4c&labelColor=14181b)
-
-Open-source gravimetric reduction in Python, from a research project at the Potential Methods Laboratory of IAG-USP (2017 – 2018). It refuses wrong input with its line and states the uncertainty of each result.
-
-### More work
-
-| Project | What it shows |
-|---|---|
-| [Azure reference architectures](https://github.com/sophie-pyxis/azure-architecture-reference) | Four architectures as local labs that break on purpose, with Azure, AWS and Google Cloud side by side. |
-| [Beverage sales lakehouse](https://github.com/sophie-pyxis/case-beverage-sales-lakehouse) | A lakehouse that audits every row before anybody can read it. Readers move with a single commit. |
-| [Credit scoring API](https://github.com/sophie-pyxis/case-ml-scoring-api) | A credit score that is safe to ask twice, and a store that does not give the income away. |
-| [Which discount pays?](https://github.com/sophie-pyxis/case-promotion-experiment) | A test on margin, not on sales, with planned looks and a rule written before the first result. |
-| [Deforestation by municipality](https://github.com/sophie-pyxis/case-deforestation-monitoring) | Deforested area without counting a hectare twice, and the size of each measurement mistake. |
-| [Star rating from review text](https://github.com/sophie-pyxis/case-review-rating-nlp) | Stars from a Portuguese review, with a test that a copy of the data cannot pass. |
-| [Win prediction from LoL line-ups](https://github.com/sophie-pyxis/lol-win-prediction) | How much of a match is decided before it starts, and where the model is wrong. With Mário Vasconcelos, for the Dados de Fato community. |
-| [Sopa Architecture Formation: from first print to architecture](https://sophie-pyxis.github.io/sopa-architecture-formation/) | A free course in English and Portuguese for people who have never programmed, from the first print to defending an enterprise architecture. 1,246 lessons in 19 levels. [View the code](https://github.com/sophie-pyxis/sopa-architecture-formation) |
+<!-- portfolio:gallery -->
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sophie-pyxis.github.io/sopa-ontology-graph/"><img src="https://raw.githubusercontent.com/sophie-pyxis/sopa-ontology-graph/main/docs/img/hero.svg" width="100%" alt="At night by a harbour, papers fall into a glowing pot of letter soup, and the steam becomes a constellation of linked facts"></a>
+<h3>SOPA Ontology Graph</h3>
+Open-source local memory for AI assistants. Every fact keeps where it came from, since when it holds and what it replaced. 39 MCP tools and 12 skills.<br><br>
+<b><a href="https://sophie-pyxis.github.io/sopa-ontology-graph/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/sopa-ontology-graph">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://sophie-pyxis.github.io/adr_hub/"><img src="https://raw.githubusercontent.com/sophie-pyxis/adr_hub/main/docs/img/hero.svg" width="100%" alt="At night, an observatory lights the one card that is in force, above a wall of card drawers"></a>
+<h3>ADR Hub</h3>
+Architecture decisions that LLMs use first, through MCP: which one is in force, where it counts and what replaced it. A person decides. Version 4 is in development.<br><br>
+<b><a href="https://sophie-pyxis.github.io/adr_hub/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/adr_hub">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sophie-pyxis.github.io/azure-architecture-reference/"><img src="https://raw.githubusercontent.com/sophie-pyxis/azure-architecture-reference/main/docs/img/hero.svg" width="100%" alt="Four floating islands, one per architecture; the harbour goes dark and comes back"></a>
+<h3>Azure reference architectures</h3>
+Four architectures as local labs that break on purpose, with Azure, AWS and Google Cloud side by side.<br><br>
+<b><a href="https://sophie-pyxis.github.io/azure-architecture-reference/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/azure-architecture-reference">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://sophie-pyxis.github.io/case-beverage-sales-lakehouse/"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-beverage-sales-lakehouse/main/docs/img/hero.svg" width="100%" alt="Bottles pass a lit gate and leave on three lanes beside a lake"></a>
+<h3>Beverage sales lakehouse</h3>
+A lakehouse that audits every row before anybody can read it. Readers move with a single commit.<br><br>
+<b><a href="https://sophie-pyxis.github.io/case-beverage-sales-lakehouse/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/case-beverage-sales-lakehouse">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sophie-pyxis.github.io/case-ml-scoring-api/"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-ml-scoring-api/main/docs/img/hero.svg" width="100%" alt="Three identical letters fly into a glowing dial and a single seal comes out"></a>
+<h3>Credit scoring API</h3>
+A credit score that is safe to ask twice, and a store that does not give the income away.<br><br>
+<b><a href="https://sophie-pyxis.github.io/case-ml-scoring-api/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/case-ml-scoring-api">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://sophie-pyxis.github.io/case-promotion-experiment/"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-promotion-experiment/main/docs/img/hero.svg" width="100%" alt="Two market stalls at dusk; the busy one loses coins through a hole while a curtain hides the scales"></a>
+<h3>Which discount pays?</h3>
+A test on margin, not on sales, with planned looks and a rule written before the first result.<br><br>
+<b><a href="https://sophie-pyxis.github.io/case-promotion-experiment/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/case-promotion-experiment">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sophie-pyxis.github.io/case-deforestation-monitoring/"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-deforestation-monitoring/main/docs/img/hero.svg" width="100%" alt="A satellite scans the edge of a clearing in a forest at night"></a>
+<h3>Deforestation by municipality</h3>
+Deforested area without counting a hectare twice, and the size of each measurement mistake.<br><br>
+<b><a href="https://sophie-pyxis.github.io/case-deforestation-monitoring/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/case-deforestation-monitoring">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://sophie-pyxis.github.io/case-review-rating-nlp/"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-review-rating-nlp/main/docs/img/hero.svg" width="100%" alt="Paper lanterns rise from a night market into five constellations, from one star to five"></a>
+<h3>Star rating from review text</h3>
+Stars from a Portuguese review, with a test that a copy of the data cannot pass.<br><br>
+<b><a href="https://sophie-pyxis.github.io/case-review-rating-nlp/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/case-review-rating-nlp">Code</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://sophie-pyxis.github.io/lol-win-prediction/"><img src="https://raw.githubusercontent.com/sophie-pyxis/lol-win-prediction/main/docs/img/hero.svg" width="100%" alt="Two mirrored constellations of five abstract sigils face each other over a glowing river"></a>
+<h3>Win prediction from LoL line-ups</h3>
+How much of a match is decided before it starts, and where the model is wrong. With Mário Vasconcelos, for the Dados de Fato community.<br><br>
+<b><a href="https://sophie-pyxis.github.io/lol-win-prediction/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/lol-win-prediction">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://sophie-pyxis.github.io/IAG_USP-GRARED-v2/"><img src="https://raw.githubusercontent.com/sophie-pyxis/IAG_USP-GRARED-v2/main/docs/img/hero.svg" width="100%" alt="A gravity meter on a hill at night: the Moon pulls at the reading, and a heavy body hides under the rock"></a>
+<h3>GRARED</h3>
+Gravity surveys from meter reading to map, from a research project at IAG-USP. It refuses wrong input and states the uncertainty of each result.<br><br>
+<b><a href="https://sophie-pyxis.github.io/IAG_USP-GRARED-v2/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/IAG_USP-GRARED-v2">Code</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://sophie-pyxis.github.io/sopa-architecture-formation/"><img src="https://raw.githubusercontent.com/sophie-pyxis/sopa-architecture-formation/main/assets/img/trilha.svg" width="100%" alt="The course path, from first print to architecture"></a>
+<h3>Sopa Architecture Formation</h3>
+A free course for people who have never programmed, from the first print to defending an enterprise architecture. 1,246 lessons in 19 levels.<br><br>
+<b><a href="https://sophie-pyxis.github.io/sopa-architecture-formation/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/sopa-architecture-formation">Code</a>
+</td>
+</tr>
+</table>
+<!-- /portfolio:gallery -->
 
 ---
 
@@ -242,7 +293,7 @@ Open-source gravimetric reduction in Python, from a research project at the Pote
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-connect.svg" width="34" align="absmiddle" alt=""> Let's connect
 
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-14181b?style=for-the-badge&logo=linkedin-white&logoColor=8fd3ff)](https://www.linkedin.com/in/sophie-pyxis/)
-[![Portfolio](https://img.shields.io/badge/sophie--pyxis.github.io-14181b?style=for-the-badge&logo=githubpages&logoColor=A78BFA)](https://sophie-pyxis.github.io)
+[![Portfolio](https://img.shields.io/badge/sophie--pyxis.github.io-14181b?style=for-the-badge&logo=html5&logoColor=A78BFA)](https://sophie-pyxis.github.io)
 [![Dev.to](https://img.shields.io/badge/Dev.to-14181b?style=for-the-badge&logo=devdotto&logoColor=F472B6)](https://dev.to/sophie-pyxis)
 
 <div align="center">

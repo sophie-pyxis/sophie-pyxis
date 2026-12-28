@@ -1,0 +1,79 @@
+{
+ "sopa-ontology-graph": {
+  "name": ["SOPA Ontology Graph", "SOPA Ontology Graph"],
+  "text": ["Open-source local memory for AI assistants. Every fact keeps where it came from, since when it holds and what it replaced. 39 MCP tools and 12 skills.", "Memória local e open source para assistentes de IA. Cada fato guarda de onde veio, desde quando vale e o que substituiu. São 39 ferramentas MCP e 12 skills."],
+  "about": "Local memory for AI assistants, as an MCP server: a knowledge graph where every fact keeps its source, its date and what it replaced. 39 tools, 12 skills",
+  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "gemini-cli", "knowledge-graph", "llm-memory", "mcp", "mcp-server", "ontology", "open-source", "portfolio", "provenance", "python"],
+  "badge": "release", "near": ["adr_hub", "sopa-architecture-formation", "case-review-rating-nlp"]
+ },
+ "adr_hub": {
+  "name": ["ADR Hub", "ADR Hub"],
+  "text": ["Architecture decisions that LLMs use first, through MCP: which one is in force, where it counts and what replaced it. A person decides. Version 4 is in development.", "Decisões de arquitetura usadas primeiro por LLMs, via MCP: qual está em vigor, onde vale e o que a substituiu. Quem decide é uma pessoa. A versão 4 está em desenvolvimento."],
+  "about": "Architecture decisions that LLMs use first, through MCP: which one is in force, where it counts and what replaced it. Windows, macOS and Linux",
+  "topics": ["adr", "ai-agents", "architecture-decision-records", "enterprise-architecture", "fastapi", "governance", "mcp", "mcp-server", "mentoring", "open-source", "portfolio", "postgresql", "python", "software-architecture"],
+  "badge": "tests", "near": ["sopa-ontology-graph", "azure-architecture-reference", "sopa-architecture-formation"]
+ },
+ "sopa-architecture-formation": {
+  "name": ["Sopa Architecture Formation", "Sopa Architecture Formation"],
+  "text": ["A free course for people who have never programmed, from the first print to defending an enterprise architecture. 1,246 lessons in 19 levels.", "Um curso gratuito para quem nunca programou, do primeiro print à defesa de uma arquitetura corporativa. São 1.246 aulas em 19 níveis."],
+  "about": "Free course in English and Portuguese, from first print to defending an enterprise architecture: 1,246 lessons in 19 levels",
+  "topics": ["beginners", "course", "curso", "data-engineering", "education", "enterprise-architecture", "learn-to-code", "mentoring", "portfolio", "portugues", "python", "software-architecture", "solution-architecture"],
+  "badge": "tests", "near": ["adr_hub", "azure-architecture-reference", "sopa-ontology-graph"]
+ },
+ "azure-architecture-reference": {
+  "name": ["Azure reference architectures", "Arquiteturas de referência na Azure"],
+  "text": ["Four architectures as local labs that break on purpose, with Azure, AWS and Google Cloud side by side.", "Quatro arquiteturas como laboratórios locais que quebram de propósito, com Azure, AWS e Google Cloud lado a lado."],
+  "about": "Four reference architectures as local labs that break on purpose, with Azure, AWS and Google Cloud side by side",
+  "topics": ["aws", "azure", "case-study", "cloud-architecture", "google-cloud", "mentoring", "portfolio", "python", "reference-architecture", "reliability", "solution-architecture"],
+  "badge": "tests", "near": ["case-beverage-sales-lakehouse", "adr_hub", "case-ml-scoring-api"]
+ },
+ "case-beverage-sales-lakehouse": {
+  "name": ["Beverage sales lakehouse", "Lakehouse de vendas de bebidas"],
+  "text": ["A lakehouse that audits every row before anybody can read it. Readers move with a single commit.", "Um lakehouse que audita cada linha antes que alguém possa ler. Os leitores mudam de versão com um único commit."],
+  "about": "Mentoring case: a lakehouse that audits every row before anybody can read it, with Delta Lake and DuckDB",
+  "topics": ["case-study", "data-engineering", "data-quality", "delta-lake", "duckdb", "lakehouse", "medallion-architecture", "mentoring", "portfolio", "python"],
+  "badge": "tests", "near": ["azure-architecture-reference", "case-deforestation-monitoring", "case-ml-scoring-api"]
+ },
+ "case-ml-scoring-api": {
+  "name": ["Credit scoring API", "API de escore de crédito"],
+  "text": ["A credit score that is safe to ask twice, and a store that does not give the income away.", "Um escore de crédito que dá para pedir duas vezes, e um registro que não entrega a renda de ninguém."],
+  "about": "Mentoring case: a credit score that is safe to ask twice. 32 requests, 1 score, and no income to steal",
+  "topics": ["aws-lambda", "case-study", "credit-scoring", "dynamodb", "fastapi", "idempotency", "machine-learning", "mentoring", "mlops", "portfolio", "python", "terraform"],
+  "badge": "tests", "near": ["case-promotion-experiment", "case-review-rating-nlp", "case-beverage-sales-lakehouse"]
+ },
+ "case-promotion-experiment": {
+  "name": ["Which discount pays?", "Qual desconto compensa?"],
+  "text": ["A test on margin, not on sales, with planned looks and a rule written before the first result.", "Um teste sobre margem, e não sobre vendas, com olhadas planejadas e regra escrita antes do primeiro resultado."],
+  "about": "Mentoring case: which discount pays? A test on margin, with planned looks and a rule written first",
+  "topics": ["ab-testing", "case-study", "causal-inference", "data-science", "experimentation", "marketing-analytics", "mentoring", "portfolio", "python", "statistics"],
+  "badge": "tests", "near": ["case-ml-scoring-api", "lol-win-prediction", "case-review-rating-nlp"]
+ },
+ "case-deforestation-monitoring": {
+  "name": ["Deforestation by municipality", "Desmatamento por município"],
+  "text": ["Deforested area without counting a hectare twice, and the size of each measurement mistake.", "Área desmatada sem contar o mesmo hectare duas vezes, e o tamanho de cada erro de medição."],
+  "about": "Mentoring case: deforested area by municipality, without counting a hectare twice, and the size of each mistake",
+  "topics": ["case-study", "data-quality", "deforestation", "geospatial", "gis", "mentoring", "portfolio", "python", "remote-sensing", "shapely"],
+  "badge": "tests", "near": ["IAG_USP-GRARED-v2", "case-beverage-sales-lakehouse", "case-promotion-experiment"]
+ },
+ "case-review-rating-nlp": {
+  "name": ["Star rating from review text", "Estrelas a partir do texto da avaliação"],
+  "text": ["Stars from a Portuguese review, with a test that a copy of the data cannot pass.", "Estrelas a partir de uma avaliação em português, com um teste em que uma cópia dos dados não passa."],
+  "about": "Mentoring case: stars from Portuguese reviews, with a test that a copy of the data cannot pass",
+  "topics": ["case-study", "data-leakage", "machine-learning", "mentoring", "model-evaluation", "nlp", "onnx", "portfolio", "portuguese", "python"],
+  "badge": "tests", "near": ["case-ml-scoring-api", "lol-win-prediction", "sopa-ontology-graph"]
+ },
+ "lol-win-prediction": {
+  "name": ["Win prediction from LoL line-ups", "Previsão de vitória pelas escalações do LoL"],
+  "text": ["How much of a match is decided before it starts, and where the model is wrong. With Mário Vasconcelos, for the Dados de Fato community.", "Quanto de uma partida se decide antes de começar, e onde o modelo erra. Com Mário Vasconcelos, para a comunidade Dados de Fato."],
+  "about": "How much of a match is decided before it starts? With Mário Vasconcelos. Not linked to Riot Games",
+  "topics": ["bayesian-statistics", "bradley-terry", "case-study", "community-project", "data-science", "esports", "league-of-legends", "machine-learning", "portfolio", "python"],
+  "badge": "tests", "near": ["case-promotion-experiment", "case-review-rating-nlp", "case-ml-scoring-api"]
+ },
+ "IAG_USP-GRARED-v2": {
+  "name": ["GRARED", "GRARED"],
+  "text": ["Gravity surveys from meter reading to map, from a research project at IAG-USP. It refuses wrong input and states the uncertainty of each result.", "Levantamentos gravimétricos, da leitura ao mapa, de um projeto de pesquisa do IAG-USP. Recusa entrada errada e informa a incerteza de cada resultado."],
+  "about": "GRARED: reduction of relative gravity surveys in Python, from meter readings to Bouguer anomalies. Started as research at IAG-USP",
+  "topics": ["geodesy", "geophysics", "geoscience", "gravimetry", "gravity", "open-source", "portfolio", "python", "research", "scientific-computing"],
+  "badge": "tests", "near": ["case-deforestation-monitoring", "case-promotion-experiment", "sopa-architecture-formation"]
+ }
+}
