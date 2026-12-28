@@ -170,6 +170,8 @@ sophie = {
 
 ---
 
+<a name="projetos-em-destaque"></a>
+
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-projects.svg" width="34" align="absmiddle" alt=""> Projetos em destaque
 
 Em 2026, refiz meus repositórios antigos com os padrões que aprendi na prática e que hoje ensino. Cada um virou um case, com decisões, testes e guia de mentoria.

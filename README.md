@@ -170,6 +170,8 @@ sophie = {
 
 ---
 
+<a name="featured-projects"></a>
+
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-projects.svg" width="34" align="absmiddle" alt=""> Featured projects
 
 In 2026 I rebuilt my older repositories with the standards I learned in practice and now teach. Each one became a case, with decisions, tests and a mentoring guide.
