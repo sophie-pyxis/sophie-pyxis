@@ -2,12 +2,16 @@
 
     python tools/standard.py <folder that holds all the clones>
 
-Texts, topics and links live in projects.json. Running it twice changes nothing.
+Texts, topics and links live in projects.json. The buttons and the dividing line are drawn here, into assets/house/, and
+every README shows them from this repository, so a change of look is one push. Running it twice changes nothing.
+The repository of the website, sophie-pyxis.github.io, keeps its own look and is never written here.
 """
 
 import json
 import re
 import sys
+import unicodedata
+from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
@@ -18,14 +22,54 @@ SITE = "https://sophie-pyxis.github.io"
 RAW = "https://raw.githubusercontent.com/sophie-pyxis"
 LINKEDIN = "https://www.linkedin.com/in/sophie-pyxis/"
 FILES = ("README.md", "README.pt-BR.md")
-DARK = "14181b"
+HOUSE = HERE.parent / "assets" / "house"
+# The palette of the house: ground, letters, copper line. The same values as in plate.py.
+DARK, LETTER, LINE = "0b0a09", "fdba74", "f97316"
+MONO = "ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
 
 
-def badge(label: str, link: str, colour: str, logo: str = "", image: str = "") -> str:
-    drawn = image or f"https://img.shields.io/badge/{quote(label.replace('-', '--'))}-{DARK}?style=for-the-badge" + (
-        f"&logo={logo}&logoColor={colour}" if logo else ""
+def draw(name: str, svg: str) -> str:
+    """Write a small picture of the house and return its public address."""
+    HOUSE.mkdir(parents=True, exist_ok=True)
+    (HOUSE / name).write_text(svg + "\n", encoding="utf-8")
+    return f"{RAW}/sophie-pyxis/main/assets/house/{name}"
+
+
+def button(label: str) -> str:
+    """Address of a button: a dark plate with a copper line, a rhombus and letters of equal width."""
+    words, wide = label.upper(), round(len(label) * 7.7)
+    name = unicodedata.normalize("NFKD", label.lower()).encode("ascii", "ignore").decode()
+    svg = (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{wide + 43}" height="28" role="img" aria-label="{escape(label, quote=True)}">'
+        f'<rect x=".5" y=".5" width="{wide + 42}" height="27" rx="3" fill="#{DARK}" stroke="#{LINE}" stroke-opacity=".6"/>'
+        f'<path d="M16 10.5l3.5 3.5-3.5 3.5-3.5-3.5z" fill="none" stroke="#{LINE}"/>'
+        f'<text x="29" y="18" textLength="{wide}" font-family="{MONO}" font-size="11.5" font-weight="600" fill="#{LETTER}">{escape(words)}</text></svg>'
     )
-    return f"[![{label}]({drawn})]({link})"
+    return draw(re.sub(r"[^a-z0-9]+", "-", name).strip("-") + ".svg", svg)
+
+
+def divider() -> str:
+    """The line with a rhombus that stands between two parts, as on the pages."""
+    svg = (
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 24" width="840" height="24" role="presentation">'
+        f'<linearGradient id="a"><stop stop-color="#{LINE}" stop-opacity="0"/><stop offset="1" stop-color="#{LINE}"/></linearGradient>'
+        f'<linearGradient id="b"><stop stop-color="#{LINE}"/><stop offset="1" stop-color="#{LINE}" stop-opacity="0"/></linearGradient>'
+        '<rect x="0" y="11.5" width="406" height="1" fill="url(#a)"/><rect x="434" y="11.5" width="406" height="1" fill="url(#b)"/>'
+        f'<path d="M420 7l5 5-5 5-5-5z" fill="none" stroke="#{LINE}" stroke-width="1.2"/></svg>'
+    )
+    return f'<img src="{draw("divider.svg", svg)}" width="100%" alt="">'
+
+
+def badge(label: str, link: str, image: str = "") -> str:
+    return f"[![{label}]({image or button(label)})]({link})"
+
+
+def repaint(text: str) -> str:
+    """Buttons written by hand get the look of the house too; their words and links stay."""
+    old = r"\[!\[([^\]]+)\]\(https://(?:img\.shields\.io|custom-icon-badges\.demolab\.com)/badge/[^)]*\)\]\(([^)]*)\)"
+    text = re.sub(old, lambda m: badge(m[1], m[2]), text)
+    # Names of tools keep their coloured logo; only the ground changes.
+    return re.sub(r"(https://(?:img\.shields\.io|custom-icon-badges\.demolab\.com)/[^)\s]*?)14181b", rf"\g<1>{DARK}", text)
 
 
 def block(text: str, name: str, body: str, before: str) -> str:
@@ -60,24 +104,24 @@ def top(repo: str, n: int) -> str:
     first = (("Open the course", "Abrir o curso") if course else ("Interactive page", "Página interativa"))[n]
     other = ("Em português", "In English")[n]
     row = [
-        badge(first, page(repo, n), "b8f5d0", "html5"),
-        badge(other, page(repo, 1 - n), "8fd3ff", "googletranslate"),
+        badge(first, page(repo, n)),
+        badge(other, page(repo, 1 - n)),
     ]
     if PROJECTS[repo]["badge"] == "tests":
         label = ("tests", "testes")[n]
         image = f"https://img.shields.io/github/actions/workflow/status/sophie-pyxis/{repo}/ci.yml?branch=main&style=for-the-badge&label={label}&labelColor={DARK}"
-        row.append(badge(label.capitalize(), f"{OWNER}/{repo}/actions/workflows/ci.yml", "", image=image))
+        row.append(badge(label.capitalize(), f"{OWNER}/{repo}/actions/workflows/ci.yml", image))
     else:
         label = ("version", "versão")[n]
-        image = f"https://img.shields.io/github/v/release/sophie-pyxis/{repo}?style=for-the-badge&label={quote(label)}&labelColor={DARK}&color=2f6b4c"
-        row.append(badge(label.capitalize(), f"{OWNER}/{repo}/releases", "", image=image))
-    row.append(badge(("Free to study", "Livre para estudar")[n] if course else ("MIT licence", "Licença MIT")[n], "LICENSE", ""))
-    return "\n".join(row)
+        image = f"https://img.shields.io/github/v/release/sophie-pyxis/{repo}?style=for-the-badge&label={quote(label)}&labelColor={DARK}&color=c2410c"
+        row.append(badge(label.capitalize(), f"{OWNER}/{repo}/releases", image))
+    row.append(badge(("Free to study", "Livre para estudar")[n] if course else ("MIT licence", "Licença MIT")[n], "LICENSE"))
+    return "\n".join(row) + f"\n\n{divider()}"
 
 
 def bottom(root: Path, repo: str, n: int) -> str:
     cells = []
-    for near in PROJECTS[repo]["near"] if repo else ("sopa-ontology-graph", "adr_hub", "case-ml-scoring-api"):
+    for near in PROJECTS[repo]["near"]:
         picture, words = hero(root, near, n)
         name = PROJECTS[near]["name"][n]
         cells.append(
@@ -93,7 +137,7 @@ def bottom(root: Path, repo: str, n: int) -> str:
             f"[{('Articles', 'Artigos')[n]}](https://dev.to/sophie-pyxis)",
         ]
     )
-    return f"## {title}\n\n<table><tr>\n" + "\n".join(cells) + f"\n</tr></table>\n\n{links}"
+    return f"{divider()}\n\n## {title}\n\n<table><tr>\n" + "\n".join(cells) + f"\n</tr></table>\n\n{links}"
 
 
 def gallery(root: Path, n: int) -> str:
@@ -128,11 +172,8 @@ def main(root: Path) -> None:
                 cut = rest.index("\n\n") + 2
                 text = start + rest[:cut] + block(rest[cut:], "top", top(repo, n), r"\A")
             text = block(text, "bottom", bottom(root, repo, n), r"^## (Licen[cç]|Author and rights|Autoria e direitos)")
-            file.write_text(text, encoding="utf-8")
+            file.write_text(repaint(text), encoding="utf-8")
     for n, name in enumerate(FILES):
-        file = root / "sophie-pyxis.github.io" / name
-        text = block(file.read_text(encoding="utf-8"), "bottom", bottom(root, "", n), r"^## (Rights|Direitos)")
-        file.write_text(text, encoding="utf-8")
         file = root / "sophie-pyxis" / name
         text = file.read_text(encoding="utf-8")
         if "<!-- portfolio:gallery -->" not in text:
@@ -140,6 +181,8 @@ def main(root: Path) -> None:
             end = text.index("\n---\n", start)
             text = f"{text[:start]}{{gallery}}\n{text[end:]}"
             text = text.replace("{gallery}", "<!-- portfolio:gallery -->\n<!-- /portfolio:gallery -->")
+        # A line with a rhombus takes the place of each plain rule.
+        text = re.sub(r"^---$", lambda _: divider(), repaint(text), flags=re.M)
         file.write_text(block(text, "gallery", gallery(root, n), ""), encoding="utf-8")
 
 

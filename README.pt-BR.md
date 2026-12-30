@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/hero.svg" width="100%" alt="Um caminho das estrelas e da geofísica, passando por visão computacional, impostos, marketing global e saúde, até a casa do lago de dados">
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/pt/hero.svg" width="100%" alt="Um caminho das estrelas e da geofísica, passando por visão computacional, impostos, marketing global e saúde, até a casa do lago de dados">
 
 # Sophie Pyxis
 
@@ -11,15 +11,15 @@ Lakehouse · Data Mesh · MLOps · IA generativa
 
 🏳️‍⚧️ **Mulher trans** &nbsp;|&nbsp; 🏛️ **Principal Data Architect · 12+ anos** &nbsp;|&nbsp; ⚧️ **Ex-Diretora Executiva, DiversificaDev**
 
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-14181b?style=for-the-badge&logo=linkedin-white&logoColor=8fd3ff)](https://www.linkedin.com/in/sophie-pyxis/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-14181b?style=for-the-badge&logo=html5&logoColor=A78BFA)](https://sophie-pyxis.github.io)
-[![Dev.to](https://img.shields.io/badge/Dev.to-14181b?style=for-the-badge&logo=devdotto&logoColor=F472B6)](https://dev.to/sophie-pyxis)
-[![CV](https://img.shields.io/badge/CV-14181b?style=for-the-badge&logo=readdotcv&logoColor=f6c177)](https://sophie-pyxis.github.io/cv/sophie-pyxis-cv-pt-br.pdf)
-![Visitas ao perfil](https://komarev.com/ghpvc/?username=sophie-pyxis&color=2f6b4c&style=for-the-badge&label=VISITAS+AO+PERFIL)
+[![LinkedIn](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/linkedin.svg)](https://www.linkedin.com/in/sophie-pyxis/)
+[![Portfolio](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/portfolio.svg)](https://sophie-pyxis.github.io)
+[![Dev.to](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/dev-to.svg)](https://dev.to/sophie-pyxis)
+[![CV](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/cv.svg)](https://sophie-pyxis.github.io/cv/sophie-pyxis-cv-pt-br.pdf)
+![Visitas ao perfil](https://komarev.com/ghpvc/?username=sophie-pyxis&color=c2410c&style=for-the-badge&label=VISITAS+AO+PERFIL)
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-about.svg" width="34" align="absmiddle" alt=""> Sobre mim
 
@@ -29,7 +29,7 @@ Defino estratégia, visão e roadmap de dados com executivos, lidero times de en
 
 Antes da CI&T, fui a **primeira Enterprise Architect** da área de IT, Digital e Inovação do **Grupo Fleury**, um dos maiores grupos de medicina diagnóstica do Brasil. Lá, criei e presidi o Architecture Review Board e liderei cerca de 30 pessoas em cinco times, com um orçamento anual de ~US$ 5,1 milhões que geri e aprovei. Na **AB InBev**, liderei 12 pessoas em dois times e cortei em 45% o custo da plataforma global de dados em um ano, de ~US$ 4,0 milhões para ~US$ 2,2 milhões. Já fiz 30 contratações.
 
----
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-impact.svg" width="34" align="absmiddle" alt=""> Resultados
 
@@ -44,7 +44,7 @@ Antes da CI&T, fui a **primeira Enterprise Architect** da área de IT, Digital e
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-work.svg" width="34" align="absmiddle" alt=""> Como eu trabalho
 
@@ -62,7 +62,7 @@ Antes da CI&T, fui a **primeira Enterprise Architect** da área de IT, Digital e
 → **FinOps e governança:** custo, qualidade de dados, segurança, privacidade e compliance desde o desenho (limites de dados FedRAMP, SOC 1, SOC 2, PCI DSS, LGPD, GDPR).<br>
 → **Pré-venda e consultoria:** todo o ciclo de vendas, de discovery, workshops, demos e provas de conceito a RFPs, propostas, ROI e business cases, para clientes, VPs e C-suite.
 
----
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-career.svg" width="34" align="absmiddle" alt=""> Carreira
 
@@ -116,59 +116,59 @@ sophie = {
 }
 ```
 
----
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-stack.svg" width="34" align="absmiddle" alt=""> Tecnologias
 
 **Plataforma de dados**
 
-![Databricks](https://img.shields.io/badge/Databricks-14181b?style=for-the-badge&logo=databricks&logoColor=FF3621)
-![Delta Lake](https://img.shields.io/badge/Delta%20Lake-14181b?style=for-the-badge&logo=databricks&logoColor=5EEAD4)
-![Unity Catalog](https://img.shields.io/badge/Unity%20Catalog-14181b?style=for-the-badge&logo=databricks&logoColor=A78BFA)
-![PySpark](https://img.shields.io/badge/PySpark-14181b?style=for-the-badge&logo=apachespark&logoColor=E25A1C)
-![Snowflake](https://img.shields.io/badge/Snowflake-14181b?style=for-the-badge&logo=snowflake&logoColor=29B5E8)
-![Microsoft Fabric](https://custom-icon-badges.demolab.com/badge/Microsoft%20Fabric-14181b?style=for-the-badge&logo=fabric)
-![SQL Server](https://custom-icon-badges.demolab.com/badge/SQL%20Server-14181b?style=for-the-badge&logo=mssql&logoColor=8fd3ff)
-![Power BI](https://custom-icon-badges.demolab.com/badge/Power%20BI-14181b?style=for-the-badge&logo=powerbi&logoColor=f6c177)
+![Databricks](https://img.shields.io/badge/Databricks-0b0a09?style=for-the-badge&logo=databricks&logoColor=FF3621)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-0b0a09?style=for-the-badge&logo=databricks&logoColor=5EEAD4)
+![Unity Catalog](https://img.shields.io/badge/Unity%20Catalog-0b0a09?style=for-the-badge&logo=databricks&logoColor=A78BFA)
+![PySpark](https://img.shields.io/badge/PySpark-0b0a09?style=for-the-badge&logo=apachespark&logoColor=E25A1C)
+![Snowflake](https://img.shields.io/badge/Snowflake-0b0a09?style=for-the-badge&logo=snowflake&logoColor=29B5E8)
+![Microsoft Fabric](https://custom-icon-badges.demolab.com/badge/Microsoft%20Fabric-0b0a09?style=for-the-badge&logo=fabric)
+![SQL Server](https://custom-icon-badges.demolab.com/badge/SQL%20Server-0b0a09?style=for-the-badge&logo=mssql&logoColor=8fd3ff)
+![Power BI](https://custom-icon-badges.demolab.com/badge/Power%20BI-0b0a09?style=for-the-badge&logo=powerbi&logoColor=f6c177)
 
 **Cloud e infraestrutura como código**
 
-![AWS](https://custom-icon-badges.demolab.com/badge/AWS-14181b?style=for-the-badge&logo=aws&logoColor=FF9900)
-![Azure](https://custom-icon-badges.demolab.com/badge/Azure-14181b?style=for-the-badge&logo=msazure&logoColor=8fd3ff)
-![GCP](https://img.shields.io/badge/GCP-14181b?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
-![Oracle](https://custom-icon-badges.demolab.com/badge/Oracle-14181b?style=for-the-badge&logo=oracle&logoColor=ff9b9b)
-![Terraform](https://img.shields.io/badge/Terraform-14181b?style=for-the-badge&logo=terraform&logoColor=A78BFA)
-![Docker](https://img.shields.io/badge/Docker-14181b?style=for-the-badge&logo=docker&logoColor=8fd3ff)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-14181b?style=for-the-badge&logo=kubernetes&logoColor=8fd3ff)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-14181b?style=for-the-badge&logo=githubactions&logoColor=8fd3ff)
+![AWS](https://custom-icon-badges.demolab.com/badge/AWS-0b0a09?style=for-the-badge&logo=aws&logoColor=FF9900)
+![Azure](https://custom-icon-badges.demolab.com/badge/Azure-0b0a09?style=for-the-badge&logo=msazure&logoColor=8fd3ff)
+![GCP](https://img.shields.io/badge/GCP-0b0a09?style=for-the-badge&logo=googlecloud&logoColor=4285F4)
+![Oracle](https://custom-icon-badges.demolab.com/badge/Oracle-0b0a09?style=for-the-badge&logo=oracle&logoColor=ff9b9b)
+![Terraform](https://img.shields.io/badge/Terraform-0b0a09?style=for-the-badge&logo=terraform&logoColor=A78BFA)
+![Docker](https://img.shields.io/badge/Docker-0b0a09?style=for-the-badge&logo=docker&logoColor=8fd3ff)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0b0a09?style=for-the-badge&logo=kubernetes&logoColor=8fd3ff)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-0b0a09?style=for-the-badge&logo=githubactions&logoColor=8fd3ff)
 
 **IA e machine learning**
 
-![MLflow](https://img.shields.io/badge/MLflow-14181b?style=for-the-badge&logo=mlflow&logoColor=8fd3ff)
-![SageMaker](https://custom-icon-badges.demolab.com/badge/SageMaker-14181b?style=for-the-badge&logo=aws&logoColor=FF9900)
-![LangChain](https://img.shields.io/badge/LangChain-14181b?style=for-the-badge&logo=langchain&logoColor=5EEAD4)
-![BERT](https://img.shields.io/badge/BERT-14181b?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-14181b?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
-![Keras](https://img.shields.io/badge/Keras-14181b?style=for-the-badge&logo=keras&logoColor=ff9b9b)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-14181b?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+![MLflow](https://img.shields.io/badge/MLflow-0b0a09?style=for-the-badge&logo=mlflow&logoColor=8fd3ff)
+![SageMaker](https://custom-icon-badges.demolab.com/badge/SageMaker-0b0a09?style=for-the-badge&logo=aws&logoColor=FF9900)
+![LangChain](https://img.shields.io/badge/LangChain-0b0a09?style=for-the-badge&logo=langchain&logoColor=5EEAD4)
+![BERT](https://img.shields.io/badge/BERT-0b0a09?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0b0a09?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![Keras](https://img.shields.io/badge/Keras-0b0a09?style=for-the-badge&logo=keras&logoColor=ff9b9b)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0b0a09?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
 
 **Linguagens e APIs**
 
-![Python](https://img.shields.io/badge/Python-14181b?style=for-the-badge&logo=python&logoColor=f6c177)
-![SQL](https://img.shields.io/badge/SQL-14181b?style=for-the-badge&logo=postgresql&logoColor=8fd3ff)
-![FastAPI](https://img.shields.io/badge/FastAPI-14181b?style=for-the-badge&logo=fastapi&logoColor=5EEAD4)
-![OpenAPI 3.0](https://img.shields.io/badge/OpenAPI%203.0-14181b?style=for-the-badge&logo=openapiinitiative&logoColor=b8f5d0)
+![Python](https://img.shields.io/badge/Python-0b0a09?style=for-the-badge&logo=python&logoColor=f6c177)
+![SQL](https://img.shields.io/badge/SQL-0b0a09?style=for-the-badge&logo=postgresql&logoColor=8fd3ff)
+![FastAPI](https://img.shields.io/badge/FastAPI-0b0a09?style=for-the-badge&logo=fastapi&logoColor=5EEAD4)
+![OpenAPI 3.0](https://img.shields.io/badge/OpenAPI%203.0-0b0a09?style=for-the-badge&logo=openapiinitiative&logoColor=b8f5d0)
 
 **Prática de arquitetura**
 
-![TOGAF](https://img.shields.io/badge/TOGAF-14181b?style=for-the-badge)
-![ArchiMate](https://img.shields.io/badge/ArchiMate-14181b?style=for-the-badge)
-![C4 Model](https://img.shields.io/badge/C4%20Model-14181b?style=for-the-badge)
-![ADRs](https://img.shields.io/badge/ADRs-14181b?style=for-the-badge)
-![Data Mesh](https://img.shields.io/badge/Data%20Mesh-14181b?style=for-the-badge)
-![FinOps](https://img.shields.io/badge/FinOps-14181b?style=for-the-badge)
+![TOGAF](https://img.shields.io/badge/TOGAF-0b0a09?style=for-the-badge)
+![ArchiMate](https://img.shields.io/badge/ArchiMate-0b0a09?style=for-the-badge)
+![C4 Model](https://img.shields.io/badge/C4%20Model-0b0a09?style=for-the-badge)
+![ADRs](https://img.shields.io/badge/ADRs-0b0a09?style=for-the-badge)
+![Data Mesh](https://img.shields.io/badge/Data%20Mesh-0b0a09?style=for-the-badge)
+![FinOps](https://img.shields.io/badge/FinOps-0b0a09?style=for-the-badge)
 
----
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 
 <a name="projetos-em-destaque"></a>
 
@@ -259,13 +259,13 @@ Um curso gratuito para quem nunca programou, do primeiro print à defesa de uma 
 </table>
 <!-- /portfolio:gallery -->
 
----
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-community.svg" width="34" align="absmiddle" alt=""> Comunidade
 
 **Diretora Executiva, DiversificaDev** (jan 2024 – abr 2025). Liderei uma comunidade de educação em tecnologia que formou **2.000+ pessoas** em Python, dados e IA, com foco em grupos sub-representados que estão entrando na área.
 
----
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-education.svg" width="34" align="absmiddle" alt=""> Formação e certificações
 
@@ -280,23 +280,23 @@ Um curso gratuito para quem nunca programou, do primeiro print à defesa de uma 
 📜 **EF SET English Certificate, C2** (mai 2025) &nbsp;·&nbsp; 📜 **Scrum, Agile Project Planning and Management** (ago 2025)<br>
 🥈 **Medalhas de prata** na Olimpíada Brasileira de Física das Escolas Públicas (OBFEP) e na Olimpíada Brasileira de Astronomia e Astronáutica (OBA)
 
----
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-activity.svg" width="34" align="absmiddle" alt=""> Atividade
 
 <div align="center">
 
-![Contribuições no GitHub](https://streak-stats.demolab.com/?user=sophie-pyxis&locale=pt_BR&hide_border=true&border_radius=14&background=14181b&stroke=2a3036&ring=b8f5d0&fire=f6c177&currStreakNum=f2f4f3&sideNums=b8f5d0&currStreakLabel=f6c177&sideLabels=b9c3ca&dates=8d98a0)
+![Contribuições no GitHub](https://streak-stats.demolab.com/?user=sophie-pyxis&locale=pt_BR&hide_border=true&border_radius=6&background=0b0a09&stroke=f97316&ring=f97316&fire=fdba74&currStreakNum=faf6f1&sideNums=fcc093&currStreakLabel=fdba74&sideLabels=d3c8bf&dates=a89d94)
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/divider.svg" width="100%" alt="">
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-connect.svg" width="34" align="absmiddle" alt=""> Vamos conversar
 
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-14181b?style=for-the-badge&logo=linkedin-white&logoColor=8fd3ff)](https://www.linkedin.com/in/sophie-pyxis/)
-[![Portfolio](https://img.shields.io/badge/sophie--pyxis.github.io-14181b?style=for-the-badge&logo=html5&logoColor=A78BFA)](https://sophie-pyxis.github.io)
-[![Dev.to](https://img.shields.io/badge/Dev.to-14181b?style=for-the-badge&logo=devdotto&logoColor=F472B6)](https://dev.to/sophie-pyxis)
+[![LinkedIn](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/linkedin.svg)](https://www.linkedin.com/in/sophie-pyxis/)
+[![Portfolio](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/portfolio.svg)](https://sophie-pyxis.github.io)
+[![Dev.to](https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/house/dev-to.svg)](https://dev.to/sophie-pyxis)
 
 <div align="center">
 
