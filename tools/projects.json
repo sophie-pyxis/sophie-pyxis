@@ -1,14 +1,14 @@
 {
  "sopa-ontology-graph": {
   "name": ["SOPA Ontology Graph", "SOPA Ontology Graph"],
-  "text": ["Open-source local memory for AI assistants. Every fact keeps where it came from, since when it holds and what it replaced. 39 MCP tools and 12 skills.", "Memória local e open source para assistentes de IA. Cada fato guarda de onde veio, desde quando vale e o que substituiu. São 39 ferramentas MCP e 12 skills."],
-  "about": "Local memory for AI assistants, as an MCP server: a knowledge graph where every fact keeps its source, its date and what it replaced. 39 tools, 12 skills",
+  "text": ["Open-source local memory for AI assistants. Every fact keeps where it came from, since when it holds and what it replaced. 39 MCP tools and 13 skills, one of them for architects who decide without giving orders.", "Memória local e open source para assistentes de IA. Cada fato guarda de onde veio, desde quando vale e o que substituiu. São 39 ferramentas MCP e 13 skills, uma delas para quem faz arquitetura e decide sem dar ordens."],
+  "about": "Local memory for AI assistants, as an MCP server: a knowledge graph where every fact keeps its source, its date and what it replaced. 39 tools, 13 skills",
   "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "gemini-cli", "knowledge-graph", "llm-memory", "mcp", "mcp-server", "ontology", "open-source", "portfolio", "provenance", "python"],
   "badge": "release", "near": ["adr_hub", "sopa-architecture-formation", "case-review-rating-nlp"]
  },
  "adr_hub": {
   "name": ["ADR Hub", "ADR Hub"],
-  "text": ["Architecture decisions that LLMs use first, through MCP: which one is in force, where it counts and what replaced it. A person decides. Version 4 is in development.", "Decisões de arquitetura usadas primeiro por LLMs, via MCP: qual está em vigor, onde vale e o que a substituiu. Quem decide é uma pessoa. A versão 4 está em desenvolvimento."],
+  "text": ["Architecture decisions that LLMs use first, through MCP: which one is in force, where it counts and what replaced it. A person decides. With guides to choose the level of a decision and to run a review. Version 4 is in development.", "Decisões de arquitetura usadas primeiro por LLMs, via MCP: qual está em vigor, onde vale e o que a substituiu. Quem decide é uma pessoa. Traz guias para escolher o nível de uma decisão e conduzir uma revisão. A versão 4 está em desenvolvimento."],
   "about": "Architecture decisions that LLMs use first, through MCP: which one is in force, where it counts and what replaced it. Windows, macOS and Linux",
   "topics": ["adr", "ai-agents", "architecture-decision-records", "enterprise-architecture", "fastapi", "governance", "mcp", "mcp-server", "mentoring", "open-source", "portfolio", "postgresql", "python", "software-architecture"],
   "badge": "tests", "near": ["sopa-ontology-graph", "azure-architecture-reference", "sopa-architecture-formation"]

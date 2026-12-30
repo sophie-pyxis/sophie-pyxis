@@ -174,7 +174,7 @@ sophie = {
 
 ## <img src="https://raw.githubusercontent.com/sophie-pyxis/sophie-pyxis/main/assets/i-projects.svg" width="34" align="absmiddle" alt=""> Projetos em destaque
 
-Em 2026, refiz meus repositórios antigos com os padrões que aprendi na prática e que hoje ensino. Cada um virou um case, com decisões, testes e guia de mentoria.
+Em 2026, refiz meus repositórios antigos com os padrões que aprendi na prática e que hoje ensino. Cada um virou um case, com decisões, testes e um guia de mentoria que liga a mesma ideia nos outros repositórios.
 
 <!-- portfolio:gallery -->
 <table>
@@ -182,13 +182,13 @@ Em 2026, refiz meus repositórios antigos com os padrões que aprendi na prátic
 <td width="50%" valign="top">
 <a href="https://sophie-pyxis.github.io/sopa-ontology-graph/pt/"><img src="https://raw.githubusercontent.com/sophie-pyxis/sopa-ontology-graph/main/docs/img/pt/hero.svg" width="100%" alt="À noite, à beira de um porto, papéis caem numa panela acesa de sopa de letrinhas, e o vapor vira uma constelação de fatos ligados"></a>
 <h3>SOPA Ontology Graph</h3>
-Memória local e open source para assistentes de IA. Cada fato guarda de onde veio, desde quando vale e o que substituiu. São 39 ferramentas MCP e 12 skills.<br><br>
+Memória local e open source para assistentes de IA. Cada fato guarda de onde veio, desde quando vale e o que substituiu. São 39 ferramentas MCP e 13 skills, uma delas para quem faz arquitetura e decide sem dar ordens.<br><br>
 <b><a href="https://sophie-pyxis.github.io/sopa-ontology-graph/pt/">Abrir a página</a></b> · <a href="https://github.com/sophie-pyxis/sopa-ontology-graph/blob/main/README.pt-BR.md">Código</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://sophie-pyxis.github.io/adr_hub/pt/"><img src="https://raw.githubusercontent.com/sophie-pyxis/adr_hub/main/docs/img/pt/hero.svg" width="100%" alt="À noite, um observatório ilumina a única ficha em vigor, acima de uma parede de gavetas"></a>
 <h3>ADR Hub</h3>
-Decisões de arquitetura usadas primeiro por LLMs, via MCP: qual está em vigor, onde vale e o que a substituiu. Quem decide é uma pessoa. A versão 4 está em desenvolvimento.<br><br>
+Decisões de arquitetura usadas primeiro por LLMs, via MCP: qual está em vigor, onde vale e o que a substituiu. Quem decide é uma pessoa. Traz guias para escolher o nível de uma decisão e conduzir uma revisão. A versão 4 está em desenvolvimento.<br><br>
 <b><a href="https://sophie-pyxis.github.io/adr_hub/pt/">Abrir a página</a></b> · <a href="https://github.com/sophie-pyxis/adr_hub/blob/main/README.pt-BR.md">Código</a>
 </td>
 </tr>
