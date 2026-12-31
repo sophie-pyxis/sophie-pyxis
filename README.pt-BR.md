@@ -250,9 +250,9 @@ Levantamentos gravimétricos, da leitura ao mapa, de um projeto de pesquisa do I
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://sophie-pyxis.github.io/sopa-architecture-formation/pt/"><img src="https://raw.githubusercontent.com/sophie-pyxis/sopa-architecture-formation/main/assets/img/trilha.svg" width="100%" alt="A trilha do curso, do primeiro print à arquitetura"></a>
+<a href="https://sophie-pyxis.github.io/sopa-architecture-formation/pt/"><img src="https://raw.githubusercontent.com/sophie-pyxis/sopa-architecture-formation/main/assets/img/trilha-pt.svg" width="100%" alt="Um anel colorido com um arco para cada um dos nove degraus de carreira, e uma escada do Estágio à Diretoria"></a>
 <h3>Sopa Architecture Formation</h3>
-Um curso gratuito para quem nunca programou, do primeiro print à defesa de uma arquitetura corporativa. São 1.278 aulas em 20 níveis, centenas delas até a pesquisa atual, com provas que explicam cada resposta.<br><br>
+Um curso gratuito para quem nunca programou, do primeiro print à defesa de uma arquitetura corporativa. São 1.278 aulas em nove degraus de carreira, do estágio à diretoria, centenas delas até a pesquisa atual, com provas que explicam cada resposta.<br><br>
 <b><a href="https://sophie-pyxis.github.io/sopa-architecture-formation/pt/">Abrir a página</a></b> · <a href="https://github.com/sophie-pyxis/sopa-architecture-formation/blob/main/README.pt-BR.md">Código</a>
 </td>
 </tr>

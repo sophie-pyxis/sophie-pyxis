@@ -250,9 +250,9 @@ Gravity surveys from meter reading to map, from a research project at IAG-USP. I
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://sophie-pyxis.github.io/sopa-architecture-formation/"><img src="https://raw.githubusercontent.com/sophie-pyxis/sopa-architecture-formation/main/assets/img/trilha.svg" width="100%" alt="The course path, from first print to architecture"></a>
+<a href="https://sophie-pyxis.github.io/sopa-architecture-formation/"><img src="https://raw.githubusercontent.com/sophie-pyxis/sopa-architecture-formation/main/assets/img/trilha.svg" width="100%" alt="A coloured ring with one arc for each of nine career steps, and a staircase from Intern to Director"></a>
 <h3>Sopa Architecture Formation</h3>
-A free course for people who have never programmed, from the first print to defending an enterprise architecture. 1,278 lessons in 20 levels, hundreds of them going up to current research, with exams that explain every answer.<br><br>
+A free course for people who have never programmed, from the first print to defending an enterprise architecture. 1,278 lessons on nine career steps, from intern to director, hundreds of them going up to current research, with exams that explain every answer.<br><br>
 <b><a href="https://sophie-pyxis.github.io/sopa-architecture-formation/">Open the page</a></b> · <a href="https://github.com/sophie-pyxis/sopa-architecture-formation">Code</a>
 </td>
 </tr>

@@ -15,8 +15,8 @@
  },
  "sopa-architecture-formation": {
   "name": ["Sopa Architecture Formation", "Sopa Architecture Formation"],
-  "text": ["A free course for people who have never programmed, from the first print to defending an enterprise architecture. 1,278 lessons in 20 levels, hundreds of them going up to current research, with exams that explain every answer.", "Um curso gratuito para quem nunca programou, do primeiro print à defesa de uma arquitetura corporativa. São 1.278 aulas em 20 níveis, centenas delas até a pesquisa atual, com provas que explicam cada resposta."],
-  "about": "Free course in English and Portuguese, from first print to defending an enterprise architecture: 1,278 lessons in 20 levels, hundreds of them going up to current research, with exams that explain every answer",
+  "text": ["A free course for people who have never programmed, from the first print to defending an enterprise architecture. 1,278 lessons on nine career steps, from intern to director, hundreds of them going up to current research, with exams that explain every answer.", "Um curso gratuito para quem nunca programou, do primeiro print à defesa de uma arquitetura corporativa. São 1.278 aulas em nove degraus de carreira, do estágio à diretoria, centenas delas até a pesquisa atual, com provas que explicam cada resposta."],
+  "about": "Free course in English and Portuguese, from first print to defending an enterprise architecture: 1,278 lessons on nine career steps, from intern to director, hundreds of them going up to current research, with exams that explain every answer",
   "topics": ["beginners", "course", "curso", "data-engineering", "education", "enterprise-architecture", "learn-to-code", "mentoring", "portfolio", "portugues", "python", "software-architecture", "solution-architecture"],
   "badge": "tests", "near": ["adr_hub", "azure-architecture-reference", "sopa-ontology-graph"]
  },
